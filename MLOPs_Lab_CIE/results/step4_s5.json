@@ -1,0 +1,23 @@
+{
+    "total predictions": 50,
+    "mean_prediction": 135.72,
+    "drift_detected": true,
+    "alerts": [
+        {
+            "feature": "cloud_cover_pct",
+            "train_mean": 44.48,
+            "live_mean": 96.71,
+            "shift": 52.24,
+            "threshold": 21.67,
+            "status": "ALERT"
+        },
+        {
+            "feature": "panel_age_years",
+            "train_mean": 11.56,
+            "live_mean": 23.15,
+            "shift": 11.59,
+            "threshold": 4.91,
+            "status": "ALERT"
+        }
+    ]
+}
