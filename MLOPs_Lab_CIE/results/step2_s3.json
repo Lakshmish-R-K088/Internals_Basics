@@ -1,0 +1,12 @@
+{
+    "image_name": "solaredge-predictor",
+    "image_tag": "v1",
+    "base_image": "python:3.10-slim",
+    "test_input": {
+        "panel_area_sqm": 34.2,
+        "sunlight_hours": 5.7,
+        "cloud_cover_pct": 52.9,
+        "panel_age_years": 9.0
+    },
+    "prediction": 162.19
+}

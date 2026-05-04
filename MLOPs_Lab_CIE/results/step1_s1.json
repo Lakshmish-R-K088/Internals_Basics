@@ -1,0 +1,22 @@
+{
+    "experiment_name": "solaredge-power-output-kwh",
+    "models": [
+        {
+            "name": "LinearRegression",
+            "mae": 19.518714391049674,
+            "rmse": 23.52975789244116,
+            "r2": 0.8429238022305514,
+            "mape": 0.1731276729990101
+        },
+        {
+            "name": "Ridge",
+            "mae": 19.548047558952625,
+            "rmse": 23.485439906139586,
+            "r2": 0.8435149468614555,
+            "mape": 0.17395070987404115
+        }
+    ],
+    "best_model": "Ridge",
+    "best_metric_name": "rmse",
+    "best_metric_value": 23.485439906139586
+}

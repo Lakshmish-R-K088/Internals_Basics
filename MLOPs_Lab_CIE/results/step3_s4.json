@@ -1,0 +1,17 @@
+{
+    "health_endpoint": "/health",
+    "predict_endpoint": "/infer",
+    "port": 8500,
+    "health_response": {
+        "status": "running",
+        "model": "Ridge",
+        "version": "1.0"
+    },
+    "test_input": {
+        "panel_area_sqm": 34.2,
+        "sunlight_hours": 5.7,
+        "cloud_cover_pct": 52.9,
+        "panel_age_years": 9
+    },
+    "prediction": 162.19
+}
